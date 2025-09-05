@@ -23,10 +23,12 @@ Libraries we will use:
 One challenge we will face is finding a good dataset to train our model on. Two options we are considering:
 
 Find a public dataset and build our project based on its format.
-* Requires less planning but not tailored to our needs.
+* Requires less planning, but is not tailored to our needs.
 
 Create our own dataset and use AI to populate it.
  * Easier to tailor to our needs.
  * Will require more planning.
+
+Another challenge we will face is the development of the mobile app. None of us have any experience with mobile app development and want to learn how to with this project. This will involve learning how to integrate the front-end and back-end in a user-friendly environment and how to make it work with the database.
 
 https://www.kaggle.com/datasets/mahdimashayekhi/health-and-lifestyle-dataset
