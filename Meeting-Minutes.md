@@ -1,0 +1,27 @@
+# 8/22/2025
+### Absent
+None
+### Duration
+50 Minutes - 9:00am - 9:50am
+
+### Meeting Summary
+Our team discussed ideas for our project.
+
+# 8/29/2025
+### Absent
+None
+### Duration
+50 Minutes - 9:00am - 9:50am
+
+### Meeting Summary
+Our team decided to build an app to predict health based on lifestyle choices using predictive modeling.
+
+# 9/5/2025
+### Absent
+None
+### Duration
+Online
+1 hours - 3:00pm - 4:00pm
+
+### Meeting Summary
+Our team worked on our project proposal and upload it to GitHub.
