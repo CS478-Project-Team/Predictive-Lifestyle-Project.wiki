@@ -21,7 +21,16 @@ Our team decided to build an app to predict health based on lifestyle choices us
 None
 ### Duration
 Online
-1 hours - 3:00pm - 4:00pm
+1 Hours - 3:00pm - 4:00pm
 
 ### Meeting Summary
 Our team worked on our project proposal and upload it to GitHub.
+
+# 9/12/2025
+### Absent
+Evan Schleter
+### Duration
+50 Minutes- 9:00am - 9:50am
+
+### Meeting Summary
+Our team worked on our project proposal presentation.
