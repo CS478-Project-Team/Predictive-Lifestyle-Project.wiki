@@ -19,7 +19,7 @@ Libraries we will use:
 Models we may use:
 * Logistic Regression
 * Random Forest
-* Neural Networkd
+* Neural Networks
 
 ## Feasability
 
