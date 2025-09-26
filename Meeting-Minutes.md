@@ -34,3 +34,12 @@ Evan Schleter
 
 ### Meeting Summary
 Our team worked on our project proposal presentation.
+
+# 9/26/2025
+### Absent
+Evan Schleter
+### Duration
+50 Minutes- 9:00am - 9:50am
+
+### Meeting Summary
+Our team worked on the user stories.
