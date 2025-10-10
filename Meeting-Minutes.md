@@ -43,3 +43,12 @@ Evan Schleter
 
 ### Meeting Summary
 Our team worked on the user stories.
+
+# 10/10/2025
+### Absent
+None
+### Duration
+50 Minutes- 9:00am - 9:50am
+
+### Meeting Summary
+Our team worked on the design documentation.
