@@ -52,3 +52,12 @@ None
 
 ### Meeting Summary
 Our team worked on the design documentation.
+
+# 10/15/2025
+### Absent
+None
+### Duration
+30 Minutes- 9:00am - 9:30am
+
+### Meeting Summary
+Discussed current parts being worked on and what to work on next.
