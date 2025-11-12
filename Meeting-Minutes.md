@@ -66,7 +66,7 @@ Discussed current parts being worked on and what to work on next.
 ### Absent
 None
 ### Duration
-30 Minutes- 9:00am - 9:30am
+50 Minutes- 9:00am - 9:50am
 
 ### Meeting Summary
 Discussed Demo 1 and plans before presenting.
@@ -75,7 +75,7 @@ Discussed Demo 1 and plans before presenting.
 ### Absent
 None
 ### Duration
-30 Minutes- 9:00am - 9:30am
+50 Minutes- 9:00am - 9:50am
 
 ### Meeting Summary
 Discussed goals for phase 2 and parts of the project that need to be improved.
