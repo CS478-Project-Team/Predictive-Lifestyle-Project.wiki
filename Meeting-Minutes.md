@@ -61,3 +61,21 @@ None
 
 ### Meeting Summary
 Discussed current parts being worked on and what to work on next.
+
+# 10/29/2025
+### Absent
+None
+### Duration
+30 Minutes- 9:00am - 9:30am
+
+### Meeting Summary
+Discussed Demo 1 and plans before presenting.
+
+# 10/29/2025
+### Absent
+None
+### Duration
+30 Minutes- 9:00am - 9:30am
+
+### Meeting Summary
+Discussed goals for phase 2 and parts of the project that need to be improved.
