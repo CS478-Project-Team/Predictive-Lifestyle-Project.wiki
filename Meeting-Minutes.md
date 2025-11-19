@@ -71,7 +71,7 @@ None
 ### Meeting Summary
 Discussed Demo 1 and plans before presenting.
 
-# 10/29/2025
+# 11/12/2025
 ### Absent
 None
 ### Duration
@@ -79,3 +79,12 @@ None
 
 ### Meeting Summary
 Discussed goals for phase 2 and parts of the project that need to be improved.
+
+ 11/19/2025
+### Absent
+None
+### Duration
+50 Minutes- 9:00am - 9:50am
+
+### Meeting Summary
+Discussed improvements that need to be done and adding database to the cloud.
